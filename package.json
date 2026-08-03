@@ -1,0 +1,40 @@
+{
+  "name": "gitscope-mcp",
+  "version": "1.0.0",
+  "description": "GitScope is an MCP server that helps AI assistants understand Git repositories through intelligent analysis tools.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist",
+    "test": "echo \"No tests yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ithesaurabh/gitscope-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "git",
+    "model-context-protocol",
+    "typescript",
+    "ai"
+  ],
+  "author": "Saurabh Jha",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ithesaurabh/gitscope-mcp/issues"
+  },
+  "homepage": "https://github.com/ithesaurabh/gitscope-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
